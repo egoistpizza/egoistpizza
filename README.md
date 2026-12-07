@@ -1,8 +1,8 @@
-<p><img src="assets/banner.svg" alt="Yusuf Özçetin. I compress neural networks with tensor networks from quantum physics." width="100%"></p>
+<p><img src="assets/banner.svg" alt="Yusuf Özçetin. Machine learning, computer vision and scientific computing." width="100%"></p>
 
-I work on parameter-efficient deep learning: segmentation networks made smaller with tensor networks, and physical models combined with machine learning. Undergraduate in Electrical & Electronics Engineering with a double major in Computer Engineering at the Turkish-German University, Istanbul; Erasmus+ semester at TU Ilmenau in 2027/28.
+I work on machine learning for vision and science. Current projects cover parameter-efficient segmentation with tensor networks, physical models combined with machine learning, and language models for text analysis. Undergraduate in Electrical & Electronics Engineering with a double major in Computer Engineering at the Turkish-German University, Istanbul; Erasmus+ semester at TU Ilmenau in 2027/28.
 
-**Open to** research internships in efficient ML, computer vision, tensor networks and quantum machine learning.
+**Open to** research internships in machine learning, computer vision and quantum machine learning.
 
 #### Publication
 
