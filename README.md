@@ -1,26 +1,32 @@
-### Yusuf Özçetin
+<p><img src="assets/banner.svg" alt="Yusuf Özçetin. I compress neural networks with tensor networks from quantum physics." width="100%"></p>
 
-I research parameter-efficient deep learning, currently compressing segmentation networks with quantum-inspired tensor networks (matrix product states). Double-major undergraduate in Electrical & Electronics Engineering and Computer Engineering at the Turkish-German University, Istanbul.
+I work on parameter-efficient deep learning: segmentation networks made smaller with tensor networks, and physical models combined with machine learning. Undergraduate in Electrical & Electronics Engineering with a double major in Computer Engineering at the Turkish-German University, Istanbul; Erasmus+ semester at TU Ilmenau in 2027/28.
 
-**Open to** research assistant and lab internship positions in efficient ML, tensor networks or computer vision.
+**Open to** research internships in efficient ML, computer vision, tensor networks and quantum machine learning.
+
+#### Publication
+
+Y. Özçetin, B. E. Turhan, S. Çıldam, İ. D. Dönmez, M. E. Özateş. *Parameter-Efficient Global Context for Medical and Natural Image Segmentation via Toeplitz Operators in a U-Net Bottleneck.* Under review at *Neural Computing and Applications*, 2026. Code: [hybrid-qtn](https://github.com/egoistpizza/hybrid-qtn).
 
 #### Research
 
-- **[hybrid-qtn](https://github.com/egoistpizza/hybrid-qtn)**: replaces the 1024-channel bottleneck of a U-Net with a tensor-train-factorized Axial MPS block, cutting bottleneck parameters by 91.8 % and the whole network's by 44.9 %. Evaluated on polyp segmentation (Kvasir-SEG, CVC-ClinicDB), road extraction and camouflaged object detection, three seeds per configuration, reproducible via Docker. Team project; I am the lead researcher and developer.
-- **[movement-segmentation-poc](https://github.com/egoistpizza/movement-segmentation-poc)**: proof of concept for adding instance segmentation masks to [`movement`](https://github.com/neuroinformatics-unit/movement), an animal-behaviour analysis library. Detects social interactions from SAM 2 masks with morphological dilation. Written for my Google Summer of Code 2026 proposal.
+- **[hybrid-qtn](https://github.com/egoistpizza/hybrid-qtn)**: replaces the 1024-channel bottleneck of a U-Net with relative axial Toeplitz operators stored as quantized tensor trains, with 91.8% fewer parameters in that stage and 44.9% fewer in the network. Higher Dice than the dense U-Net in all 12 seed pairs on Kvasir-SEG; controls fixed before training show the gain comes from global mixing. Also evaluated on camouflaged-object detection, DUTS, CVC-ClinicDB and road extraction, reproducible via Docker. Team of four students with a supervisor; I led the methodology.
+- **[jominy-ml](https://github.com/egoistpizza/jominy-ml)**: predicts the hardenability curve of low-alloy steels from composition. A finite-volume heat-conduction solver and a metallurgical hardness model, compared with machine-learning predictors under leave-one-grade-out cross-validation on 11 steel grades.
+- **[tbmm-semantic-change](https://github.com/egoistpizza/tbmm-semantic-change)**: how the meanings of 38 words changed in Turkish parliamentary debates from 2000 to 2026. 3,214 plenary sittings, BERTurk embeddings of 1.18M usages, permutation tests against control words and change-point detection.
+- **[movement-segmentation-poc](https://github.com/egoistpizza/movement-segmentation-poc)**: proof of concept for adding instance segmentation masks to [`movement`](https://github.com/neuroinformatics-unit/movement), an animal-behaviour analysis library. Written for my Google Summer of Code 2026 proposal.
 
-#### Other work
+#### Engineering
 
-- **[KayraUAV](https://github.com/egoistpizza/KayraUAV)**: led KAYRA UAV Team for Teknofest 2023 and developed its AI systems: real-time YOLO/OpenCV target detection on edge hardware and the dataset annotation pipeline.
-- **[stv-election-cli](https://github.com/egoistpizza/stv-election-cli)**: exact-arithmetic Single Transferable Vote counter implementing the ERS Weighted Inclusive Gregory Method. Used for the TDU InformatiX General Assembly election.
+- **[KayraUAV](https://github.com/egoistpizza/KayraUAV)**: captained KAYRA UAV Team through two TEKNOFEST seasons (2022–23) and built its real-time YOLO/OpenCV target detection and dataset annotation pipeline.
+- **[stv-election-cli](https://github.com/egoistpizza/stv-election-cli)**: exact-arithmetic Single Transferable Vote counter (ERS Weighted Inclusive Gregory Method), used for the TDU InformatiX General Assembly election.
 
 #### Teaching
 
-- Designed and taught C and MATLAB masterclasses for 100+ undergraduates at TDU InformatiX ([C material](https://github.com/egoistpizza/tdu-c-masterclass)).
-- Built and tutored the club's competitive programming workshop, Fall 2025 ([solutions](https://github.com/egoistpizza/cp-workshop)).
+- C and MATLAB exam-preparation masterclasses at TDU InformatiX, up to 130 applicants per class ([C material](https://github.com/egoistpizza/tdu-c-masterclass)).
+- Ten competitive programming workshops, Fall 2025 ([solutions](https://github.com/egoistpizza/cp-workshop)).
 
-**Tools:** Python, PyTorch, C, C++, MATLAB, OpenCV, Docker, Linux
+**Tools:** Python, PyTorch, NumPy, SciPy, scikit-learn, Hugging Face Transformers, OpenCV, Qiskit, C, C++, MATLAB, Docker, Linux
 
 #### Contact
 
-**Email:** [yusufozcetin@proton.me](mailto:yusufozcetin@proton.me). Also on [LinkedIn](https://www.linkedin.com/in/yusuf-ozcetin/) and [egoistpizza.github.io](https://egoistpizza.github.io/).
+[yusufozcetin@proton.me](mailto:yusufozcetin@proton.me) · [LinkedIn](https://www.linkedin.com/in/yusuf-ozcetin/) · [egoistpizza.github.io](https://egoistpizza.github.io/)
